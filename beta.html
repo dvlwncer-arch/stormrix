@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; media-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="same-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beta · Stormrix</title>
+<meta name="description" content="Stormrix's private beta status, what works today, and how to verify a build before installing it.">
+
+<meta name="theme-color" content="#F3F6FA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#08090B" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Stormrix">
+<meta property="og:title" content="Beta · Stormrix">
+<meta property="og:description" content="Stormrix's private beta status, what works today, and how to verify a build before installing it.">
+<meta property="og:image" content="https://dvlwncer-arch.github.io/stormrix/img/og/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Stormrix logo and name.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/icons/icon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="img/icons/icon-16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="img/icons/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages.css">
+<script src="js/site.js" defer></script>
+<script src="js/letters.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html" aria-label="Stormrix home">
+    <svg class="wordmark" aria-hidden="true"><use href="img/brand.svg#wordmark"/></svg>
+  </a>
+  <nav aria-label="Main">
+    <a href="index.html#who">Find it</a>
+    <a href="index.html#do">Do it</a>
+    <a href="support.html">Support</a>
+    <a class="pill" href="beta.html#download">Download</a>
+  </nav>
+  <button class="theme-toggle" type="button" aria-label="Switch colour theme" data-theme-toggle><span class="sun" aria-hidden="true"></span></button>
+</header>
+<main id="main">
+<div class="band fixed"><h1 data-tube="Get the beta.">Get the beta.</h1></div>
+<div class="doc">
+<p class="lead">Free, for Windows 11. It's early: expect rough edges, and tell us what breaks.</p>
+<h2 id="download">Download</h2>
+<div data-builds aria-live="polite"><div class="build"><h3>Stormrix 0.9.5 beta</h3><p class="fine">69.4 MB · One installer with the AI engine and the picture engine inside. No administrator rights. The small AI is a separate 2.7 GB download.</p><a class="btn primary" href="downloads/Stormrix-0.9.5-beta-setup.exe" download>Download Stormrix-0.9.5-beta-setup.exe</a><p>SHA-256: <code>69f0b4e2b25ad5c5c4a2d21705b3665b5bb79bd62de7a117c033670506e8c64a</code></p></div></div>
+<h2>Before you install</h2>
+<ol>
+<li>Download it only from this page.</li>
+<li>Check that it's the real file. In PowerShell: <code>Get-FileHash .\Stormrix-0.9.5-beta-setup.exe -Algorithm SHA256</code>. The long number has to match the one above. If it doesn't, don't install it.</li>
+<li>Stormrix isn't signed yet, so Windows may warn you, and PCs with Smart App Control on will block it. Please leave that protection on and wait for the signed version.</li>
+</ol>
+<h2>What you need</h2>
+<ul>
+<li>Windows 11 on a 64-bit PC. Checks and fixes work on any of them.</li>
+<li>For the AI: 8 GB of memory and 2.7 GB of space for the smallest useful one. A graphics card makes it faster.</li>
+<li>For pictures: a graphics card with 6 GB or more, and about 6.5 GB of space.</li>
+</ul>
+<h2>Try these first</h2>
+<ol>
+<li><b>What changed?</b> Open Troubleshoot, then What changed. Two weeks of crashes, next to what you installed.</li>
+<li><b>Deep Scan.</b> It reads Windows' own notes and says if a fix is digital or physical. It changes nothing.</li>
+<li><b>Download the AI</b> on Home, then ask “why is my game lagging?”</li>
+<li><b>Overdrive.</b> Turn it on, hold right Ctrl and say “open Notepad and type hello”. Sending, deleting, paying and signing in always ask first.</li>
+<li><b>Can it run?</b> In Troubleshoot, paste what a game asks for. Every part of your PC is compared with it.</li>
+<li><b>Throw Ghost.</b> His page has a ball, a lamp and a bed.</li>
+</ol>
+<h2>Not finished</h2>
+<ul>
+<li>Phone calls, the phone page and the webcam guard have only been tried on made-up accounts and pictures.</li>
+<li>Overdrive can click the wrong thing. Watch it, and move the mouse to stop it.</li>
+<li>Making pictures doesn't work on PCs with Smart App Control on.</li>
+</ul>
+</div>
+</main>
+<footer class="foot">
+  <div class="foot-brand"><svg class="mark" aria-hidden="true"><use href="img/brand.svg#mark"/></svg> Stormrix</div>
+  <nav aria-label="Footer">
+    <a href="support.html">Support</a>
+    <a href="legal/contact.html">Contact</a>
+    <a href="legal/privacy.html">Privacy</a>
+    <a href="legal/cookies.html">Cookies</a>
+    <a href="legal/terms.html">Terms</a>
+    <a href="legal/refunds.html">Refunds</a>
+    <a href="legal/accessibility.html">Accessibility</a>
+  </nav>
+  <p class="fine">Stormrix isn't affiliated with Microsoft. Windows is a trademark of the Microsoft group of companies.</p>
+</footer>
+</body>
+</html>

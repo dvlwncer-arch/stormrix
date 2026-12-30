@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; media-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="same-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Stormrix</title>
+<meta name="description" content="What Stormrix and this website know about you, what stays on your PC, and how to have your data deleted.">
+
+<meta name="theme-color" content="#F3F6FA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#08090B" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Stormrix">
+<meta property="og:title" content="Privacy policy · Stormrix">
+<meta property="og:description" content="What Stormrix and this website know about you, what stays on your PC, and how to have your data deleted.">
+<meta property="og:image" content="https://dvlwncer-arch.github.io/stormrix/img/og/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Stormrix logo and name.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../img/icons/icon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../img/icons/icon-16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="../img/icons/apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/pages.css">
+<script src="../js/site.js" defer></script>
+<script src="../js/letters.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="../index.html" aria-label="Stormrix home">
+    <svg class="wordmark" aria-hidden="true"><use href="../img/brand.svg#wordmark"/></svg>
+  </a>
+  <nav aria-label="Main">
+    <a href="../index.html#who">Find it</a>
+    <a href="../index.html#do">Do it</a>
+    <a href="../support.html">Support</a>
+    <a class="pill" href="../beta.html#download">Download</a>
+  </nav>
+  <button class="theme-toggle" type="button" aria-label="Switch colour theme" data-theme-toggle><span class="sun" aria-hidden="true"></span></button>
+</header>
+<main id="main">
+<div class="band yellow"><h1 data-tube="Privacy policy.">Privacy policy</h1></div>
+<div class="doc">
+<p class="fine">Last updated 28 December 2026.</p>
+<h2>Short version</h2>
+<p>Stormrix runs on your PC. There is no account and no usage tracking. We don't receive your chats, voice, pictures, files or health readings. The only personal data we ever hold is what you choose to send us, such as an email.</p>
+
+<h2>Who we are</h2>
+<p>An independent developer in India makes Stormrix, runs this website and is responsible for the personal data described here. You can reach us at <a href="mailto:stormrixteam@gmail.com">stormrixteam@gmail.com</a>. How to complain is on the <a href="contact.html">contact page</a>.</p>
+
+<h2>What stays on your PC</h2>
+<ul>
+<li><b>Your personal files.</b> Chats, diary, tasks, reminders, health readings and Overdrive's history are encrypted with a key made on your PC.</li>
+<li><b>Your password, if you set one.</b> Then those files open only with your password, Windows Hello or your recovery code. We don't have a copy of any of them, and we can't reset the password. If you lose all three, the data is gone for good.</li>
+<li><b>Without a password,</b> the key is tied to your Windows account, so anyone who can use your Windows account can open Stormrix.</li>
+<li><b>Voice.</b> The microphone is off until you turn it on. Speech is turned into text on this PC.</li>
+<li><b>Your screen.</b> If you ask Stormrix to look, it takes one picture and gives it to the AI on your PC. Overdrive reads the buttons and text of the app it's working in, on your PC.</li>
+<li><b>Pictures you make</b> are drawn by your own graphics card and saved on your PC. The words you type for them aren't sent anywhere.</li>
+<li><b>Warnings.</b> Once a day Stormrix notes how much space is left on your Windows drive, so it can warn you before it's full. If you turn on “Remember my settings too”, it also notes which programs start with Windows, the power plan, the proxy and the default browser. Both are encrypted and can be switched off.</li>
+<li><b>Health history,</b> if you turn it on: up to 90 days of processor and memory readings, last start times, drive space and startup entry counts.</li>
+<li><b>Email app password and Twilio keys,</b> if you add them, in Windows Credential Manager.</li>
+</ul>
+
+<h2>The webcam guard</h2>
+<p>It's off until you turn it on. It never saves or sends a picture. It keeps lists of numbers that describe your face, encrypted, on your PC. In many countries these count as biometric data, so Stormrix asks for your agreement first. They stay until you press Delete in Stormrix. We never receive them, sell them or share them. Other people's faces are compared with yours and forgotten.</p>
+
+<h2>When Stormrix goes online</h2>
+<ul>
+<li><b>AI setup.</b> When you press Download, Stormrix gets the model you chose from ollama.com. The picture model and the webcam guard's files come from huggingface.co. These sites see your IP address.</li>
+<li><b>Email, if you connect it.</b> Stormrix signs in to your own mail provider and reads who wrote, the subject and the date. When you ask Overdrive to write an email, it opens a draft in your own mail app, and sending always waits for your yes.</li>
+<li><b>Your phone, if you connect one.</b> Messages between your phone and your PC are locked on one and opened on the other. They pass through a relay that can't read them. It sees IP addresses, times and sizes, and deletes messages that aren't collected within a day. Notifications go through your phone's own notification service and don't say what they are about, except “Your PC is locked”.</li>
+<li><b>Phone calls, if you set them up.</b> Stormrix uses your own Twilio account. Twilio gets your number and the words it reads out to you.</li>
+<li><b>Deep Scan's connection check.</b> It contacts your router and msftconnecttest.com, the Microsoft address Windows itself uses. Microsoft sees your IP address, as with any visit.</li>
+<li><b>Apps, searches and pages you ask Stormrix to open</b> connect in their own way, under their own policies.</li>
+</ul>
+<p>The AI model runs on your PC through the Ollama engine included with Stormrix, with its cloud features turned off.</p>
+
+<h2>This website</h2>
+<p>There are no cookies, no page counting, no advertising and nothing loaded from other companies. The <a href="cookies.html">cookie policy</a> lists the little that is kept in your own browser.</p>
+<p>The site is hosted on GitHub Pages. GitHub logs visitors' IP addresses for security, under its own privacy statement.</p>
+
+<h2>When you write to us</h2>
+<table>
+<caption class="sr-only">Personal data we receive when you write to us</caption>
+<thead><tr><th scope="col">What</th><th scope="col">Why</th><th scope="col">How long</th></tr></thead>
+<tbody>
+<tr><td>Your message</td><td>To fix problems and improve Stormrix</td><td>Up to 12 months</td></tr>
+<tr><td>Your email address, if you give it</td><td>To answer you</td><td>Up to 12 months</td></tr>
+</tbody>
+</table>
+<p>We use these because you agreed to it, or to answer a request you made. You can change your mind at any time and we'll delete them. We don't sell them, use them for advertising or train AI on them. Please leave out passwords, payment details and anything private.</p>
+<p>GitHub Issues are different: GitHub runs them and everybody can read them.</p>
+
+<h2>Your rights</h2>
+<p>You can ask for a copy of what we hold about you, have it corrected or deleted, or take back your agreement. Write to <a href="mailto:stormrixteam@gmail.com">stormrixteam@gmail.com</a> and we'll answer within 30 days. We may ask for a detail that shows it's really you.</p>
+<p>If you're not happy with our answer you can complain to the data protection authority where you live. In India that is the Data Protection Board of India.</p>
+<p>What Stormrix keeps on your PC is already in your hands. You can delete your chats, your face data and connected phones inside Stormrix.</p>
+
+<h2>Children</h2>
+<p>Stormrix isn't aimed at children. If you're under 18, use it only with the agreement of a parent or guardian, and let them write to us instead of you. If we learn that a child sent us personal data without that agreement, we delete it.</p>
+
+<h2>If something goes wrong</h2>
+<p>If data we hold is ever lost or leaked, we'll tell the people affected and the authorities as the law asks.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the date at the top changes too. If a change means we would collect more, we'll say so here before it starts.</p>
+</div>
+</main>
+<footer class="foot">
+  <div class="foot-brand"><svg class="mark" aria-hidden="true"><use href="../img/brand.svg#mark"/></svg> Stormrix</div>
+  <nav aria-label="Footer">
+    <a href="../support.html">Support</a>
+    <a href="../legal/contact.html">Contact</a>
+    <a href="../legal/privacy.html">Privacy</a>
+    <a href="../legal/cookies.html">Cookies</a>
+    <a href="../legal/terms.html">Terms</a>
+    <a href="../legal/refunds.html">Refunds</a>
+    <a href="../legal/accessibility.html">Accessibility</a>
+  </nav>
+  <p class="fine">Stormrix isn't affiliated with Microsoft. Windows is a trademark of the Microsoft group of companies.</p>
+</footer>
+</body>
+</html>

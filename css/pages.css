@@ -1,0 +1,31 @@
+/* Download, support and legal pages: the home page's bar, a coloured band with our lettering, then plain readable text. */
+body { --ink: #141414; --side: max(24px, calc((100vw - 760px) / 2)); font: 400 18px/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; overflow-x: clip; }
+.top { max-width: none; padding: 14px clamp(20px, 5vw, 84px); background: none; pointer-events: none; gap: 10px; }
+.top > * { pointer-events: auto; }
+.brand, .top nav { background: var(--ink); color: #fff; border-radius: 99px; padding: 0 20px; height: 48px; }
+.brand:hover { color: #fff; }
+.brand .wordmark { width: 146px; height: 25px; margin-top: -3px; }
+.top nav { gap: 4px; padding: 0 6px 0 14px; font-size: 16px; font-weight: 600; }
+.top nav a { color: #fff; padding: 6px 12px; border-radius: 99px; } .top nav a:hover { color: #FFC91F; }
+.top nav .pill { background: #fff; color: var(--ink); border: 0; } .top nav .pill:hover { background: #FFC91F; color: var(--ink); }
+.theme-toggle { width: 48px; height: 48px; border: 0; background: var(--ink); } .sun { background: #fff; border-color: #fff; }
+.band { position: relative; margin-top: -76px; padding: 150px var(--side) 90px; background: var(--c); color: var(--on, var(--ink)); }
+.band::after { content: ""; position: absolute; left: 0; right: 0; bottom: -33px; height: 34px; background: var(--c); -webkit-mask: url(../img/hem.svg) repeat-x 0 0 / auto 100%; mask: url(../img/hem.svg) repeat-x 0 0 / auto 100%; }
+.band.yellow { --c: #FFC91F; } .band.pink { --c: #FF8CC6; } .band.fixed { --c: #1FC77E; } .band.blue { --c: #1F5BFF; --on: #fff; }
+.band h1 { font-size: clamp(46px, 8vw, 112px); line-height: 1; letter-spacing: 0; }
+.tube { display: block; } .tl { display: flex; flex-wrap: wrap; gap: 0 .26em; margin-bottom: .1em; }
+.w { height: 1.1em; width: calc(var(--w) * .7639em); max-width: 100%; overflow: visible; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+.w path { stroke-width: 17; transition: stroke-width .25s; stroke-dasharray: 1.001 1.2; stroke-dashoffset: 1.1; }
+.in .w path { animation: write .7s cubic-bezier(.6, 0, .2, 1) forwards; animation-delay: calc(var(--i) * 25ms); }
+@keyframes write { to { stroke-dashoffset: 0; } }
+.lost { position: absolute; right: 9vw; bottom: 30px; width: clamp(90px, 14vw, 200px); rotate: 9deg; }
+.doc { max-width: none; padding: 80px var(--side) 110px; }
+.doc h2 { font-size: 30px; letter-spacing: -.01em; margin-top: 52px; }
+.doc p, .doc li, .doc td { color: var(--fg); }
+.doc p.fine { color: var(--muted); }
+.build, .notice { border: 0; border-radius: 30px; background: var(--sunken); padding: 28px 30px; }
+.btn { border-width: 3px; font-weight: 700; padding: 12px 26px; transition: transform .2s cubic-bezier(.3, 1.8, .5, 1); } .btn:hover { transform: scale(1.05) rotate(-1deg); }
+.foot { max-width: none; border: 0; background: var(--ink); color: #fff; padding: 60px clamp(20px, 5vw, 84px) 50px; } .foot a:hover { color: #FFC91F; } .foot .fine { color: #C9C9C9; }
+@media (max-width: 700px) { .top nav a:not(.pill) { display: none; } .top nav { padding: 0 6px; } .band { padding: 120px 24px 60px; } }
+@media (prefers-reduced-motion: reduce) { .w path { stroke-dashoffset: 0; animation: none !important; transition: none; } }
+@media (forced-colors: active) { .w { stroke: CanvasText; } }

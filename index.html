@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; media-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="same-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stormrix: your PC is being weird? Ask Ghost.</title>
+<meta name="description" content="Your PC is slow, loud or crashing? Stormrix looks for the cause, tells you in plain words and helps you fix it, on your own PC. Free beta for Windows 11.">
+
+<meta name="theme-color" content="#1F5BFF">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Stormrix">
+<meta property="og:title" content="Your PC is being weird? Ask Ghost.">
+<meta property="og:description" content="Your PC is slow, loud or crashing? Stormrix looks for the cause, tells you in plain words and helps you fix it, on your own PC. Free beta for Windows 11.">
+<meta property="og:image" content="https://dvlwncer-arch.github.io/stormrix/img/og/og-home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Stormrix desktop assistant for Windows, with a preview of the app.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/icons/icon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="img/icons/icon-16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="img/icons/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/home.css">
+<script src="js/opening.js"></script>
+<script src="js/letters.js" defer></script>
+<script src="js/home.js" defer></script>
+<script src="js/tour.js" defer></script>
+</head>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="brand" href="index.html" aria-label="Stormrix home"><svg class="wordmark" aria-hidden="true"><use href="img/brand.svg#wordmark"/></svg></a>
+  <nav aria-label="Main">
+    <a href="#what">What it is</a>
+    <a href="#can">Can it…?</a>
+    <a href="#plug">Privacy</a>
+    <a href="#price">Price</a>
+    <a class="pill" href="beta.html#download">Download</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero" id="hero" aria-labelledby="hero-title">
+  <div class="flood" aria-hidden="true"></div>
+  <h1 id="hero-title" data-tube="Your PC is|being weird.">Your PC is being weird.</h1>
+  <div class="hero-foot" data-solid>
+    <p class="lede"><b data-hint>Throw the problems at Ghost.</b> Stormrix does it for real: it finds what’s wrong with your Windows PC, says it in plain words, and helps you fix it.</p>
+    <p class="actions"><a class="btn" href="beta.html#download">Download the beta</a> <button class="btn line" type="button" data-again hidden>Break it again</button></p>
+  </div>
+  <div class="mouthful" data-ghost>
+    <p class="bubble" data-bubble role="status">I’m hungry.</p>
+    <svg class="ghost" viewBox="0 -14 64 78" aria-hidden="true"><use class="skin" href="img/brand.svg#ghost" x="4" y="2" width="56" height="62"/><path class="spark" d="M33.8 37.16L29.9 41.66L31.7 41.66L30.5 44.96L34.4 40.16L32.42 40.16Z"/><g class="lights"><rect x="7.39" y="17.14" width="4.14" height="10.58" rx="2.07"/><rect x="52.47" y="17.14" width="4.14" height="10.58" rx="2.07"/></g><g class="face"><rect class="screen" x="14.52" y="12.54" width="34.96" height="19.32" rx="8.74"/><g class="eyes"><rect x="23.38" y="17.6" width="3.91" height="9.2" rx="1.96"/><rect x="36.72" y="17.6" width="3.91" height="9.2" rx="1.96"/></g><path class="glad" d="M21.19 24.27L24.64 19.9L28.09 24.27M35.91 24.27L39.36 19.9L42.81 24.27"/><ellipse class="mouth" cx="32" cy="22.2" rx="5.4" ry="6.4"/></g><use class="hat" x="17" y="-11" width="30" height="20"/></svg>
+  </div>
+  <div class="mons" role="group" aria-label="Five problems. Give them to Ghost.">
+    <button class="mon" type="button" data-kind="lag" aria-label="Give Lag to Ghost"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="img/cast.svg#lag"/></svg><span aria-hidden="true">Lag</span></button>
+    <button class="mon" type="button" data-kind="heat" aria-label="Give Overheating to Ghost"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="img/cast.svg#heat"/></svg><span aria-hidden="true">Overheating</span></button>
+    <button class="mon" type="button" data-kind="full" aria-label="Give Full disk to Ghost"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="img/cast.svg#full"/></svg><span aria-hidden="true">Full disk</span></button>
+    <button class="mon" type="button" data-kind="mute" aria-label="Give No sound to Ghost"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="img/cast.svg#mute"/></svg><span aria-hidden="true">No sound</span></button>
+    <button class="mon" type="button" data-kind="crash" aria-label="Give Crashes to Ghost"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="img/cast.svg#crash"/></svg><span aria-hidden="true">Crashes</span></button>
+  </div>
+</section>
+
+<section class="what" id="what" aria-labelledby="what-title">
+  <h2 id="what-title" data-tube="So what is it?">So what is it?</h2>
+  <p class="big">Stormrix is an app for your Windows PC. Tell it what’s wrong and it finds the cause. It can also use your apps for you, plan your week, write, draw and code. Its AI runs on your PC.</p>
+  <div class="tour" data-tour>
+    <div class="tabs" role="tablist" aria-label="What Stormrix does">
+      <button type="button" role="tab" id="t-fix" aria-controls="p-fix" aria-selected="true">Fix</button>
+      <button type="button" role="tab" id="t-ask" aria-controls="p-ask" aria-selected="false" tabindex="-1">Ask</button>
+      <button type="button" role="tab" id="t-talk" aria-controls="p-talk" aria-selected="false" tabindex="-1">Talk</button>
+      <button type="button" role="tab" id="t-plan" aria-controls="p-plan" aria-selected="false" tabindex="-1">Plan</button>
+      <button type="button" role="tab" id="t-make" aria-controls="p-make" aria-selected="false" tabindex="-1">Draw</button>
+      <button type="button" role="tab" id="t-code" aria-controls="p-code" aria-selected="false" tabindex="-1">Code</button>
+    </div>
+    <div class="screen">
+      <div role="tabpanel" id="p-fix" aria-labelledby="t-fix">
+        <div class="words"><h3>It measures first, then it talks.</h3><p>Processor, memory, disk, heat, sound, crashes, Wi-Fi. Then one likely cause and the steps to fix it. Most fixes have a button, and most can be undone.</p>
+          <button class="btn" type="button" data-check>Check this PC</button></div>
+        <div class="stage fixer" data-fixer>
+          <span class="meter">Processor<i data-v="24"></i></span><span class="meter">Memory<i data-v="41"></i></span><span class="meter">Disk<i data-v="12"></i></span>
+          <p class="told" data-told role="status">This pretend PC feels slow. Check it.</p>
+        </div>
+      </div>
+      <div role="tabpanel" id="p-ask" aria-labelledby="t-ask" hidden>
+        <div class="words"><h3>Ask like you’d ask a friend.</h3><p>No tech words needed. It says if the problem is in Windows or in the hardware. You can also show it one screenshot.</p></div>
+        <div class="stage chatter" data-chatter>
+          <div class="log" data-log aria-live="polite"><p class="a">What’s it doing?</p></div>
+          <div class="chips" role="group" aria-label="Pick a question">
+            <button type="button" data-q="loud">Why is it so loud?</button><button type="button" data-q="blue">I got a blue screen</button><button type="button" data-q="wifi">My Wi-Fi is slow</button>
+          </div>
+        </div>
+      </div>
+      <div role="tabpanel" id="p-talk" aria-labelledby="t-talk" hidden>
+        <div class="words"><h3>Hands full? Talk.</h3><p>Press a key and speak. Your voice is turned into words on your PC, and the recording is deleted right after.</p></div>
+        <div class="stage talker" data-talker>
+          <button class="mic" type="button" data-mic aria-label="Pretend to talk"><i></i><i></i><i></i><i></i><i></i></button>
+          <p class="told" data-heard role="status">Press it. Your real microphone stays off.</p>
+        </div>
+      </div>
+      <div role="tabpanel" id="p-plan" aria-labelledby="t-plan" hidden>
+        <div class="words"><h3>Say it, and it’s in your week.</h3><p>Planner, tasks, reminders and a diary. All of it stays on your PC, encrypted.</p>
+          <div class="chips" role="group" aria-label="Add something to the week"><button type="button" data-add="gym">Gym every Monday at 6</button><button type="button" data-add="dentist">Dentist on Friday at 10:30</button><button type="button" data-add="movie">Movie night on Saturday</button></div></div>
+        <div class="stage planner" data-planner><b>Mon</b><b>Tue</b><b>Wed</b><b>Thu</b><b>Fri</b><b>Sat</b><b>Sun</b><p class="told" data-planned role="status">An empty week. Lucky you.</p></div>
+      </div>
+      <div role="tabpanel" id="p-make" aria-labelledby="t-make" hidden>
+        <div class="words"><h3>Type a picture.</h3><p>The picture maker runs on your PC too. It’s a separate download and needs a good graphics card.</p>
+          <div class="chips" role="group" aria-label="Who is in the picture"><button type="button" data-hero="ghost" aria-pressed="true">A ghost</button><button type="button" data-hero="cat" aria-pressed="false">A cat</button></div>
+          <div class="chips" role="group" aria-label="Where"><button type="button" data-place="moon" aria-pressed="true">on the moon</button><button type="button" data-place="sea" aria-pressed="false">at the sea</button><button type="button" data-place="city" aria-pressed="false">in the city</button></div></div>
+        <div class="stage painter"><svg viewBox="0 0 320 240" role="img" data-paint aria-label="A drawn ghost on the moon"></svg><p class="told">We drew this one by hand. The app’s AI makes real pictures.</p></div>
+      </div>
+      <div role="tabpanel" id="p-code" aria-labelledby="t-code" hidden>
+        <div class="words"><h3>It writes. You decide.</h3><p>Pick a folder and say what should change. You see every line before anything is saved.</p>
+          <p class="quote">“Add a button that counts.”</p>
+          <button class="btn" type="button" data-write>Write it</button> <button class="btn line" type="button" data-apply hidden>Apply</button></div>
+        <div class="stage coder" data-coder>
+          <pre data-lines aria-label="The change"><span>&lt;h1&gt;My shop&lt;/h1&gt;</span></pre>
+          <div class="site" data-site><b>My shop</b><button type="button" data-count hidden>Clicked 0 times</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="note">An example you can play with, not the app itself. The numbers and names are made up.</p>
+</section>
+
+<section class="who" id="who" aria-labelledby="who-title">
+  <h2 id="who-title" data-tube="Who did it?">Who did it?</h2>
+  <div class="game" data-game>
+    <p class="says" data-says aria-live="polite">“My game stutters every few seconds.”</p>
+    <div class="suspects" data-suspects></div>
+    <div class="verdict"><p data-verdict role="status">Watch the bars, then pick the one that’s guilty.</p><button class="btn" type="button" data-next hidden>Next case</button></div>
+  </div>
+  <p class="note">A game with made-up numbers. Stormrix measures the real ones on your PC, then names the app.</p>
+</section>
+
+<section class="when" id="when" aria-labelledby="when-title">
+  <h2 id="when-title" data-tube="It worked on Monday.">It worked on Monday.</h2>
+  <div class="week" data-week>
+    <ol class="days"><li><span class="pile"></span><b>Mon</b><span class="did"></span></li><li><span class="pile"></span><b>Tue</b><span class="did"></span></li><li><span class="pile"></span><b>Wed</b><span class="did"></span></li><li><span class="pile"></span><b>Thu</b><span class="did"></span></li><li><span class="pile"></span><b>Fri</b><span class="did"></span></li><li><span class="pile"></span><b>Sat</b><span class="did"></span></li><li><span class="pile"></span><b>Sun</b><span class="did"></span></li></ol>
+    <div class="track"><input type="range" min="0" max="6" step="0.01" value="0" aria-label="Move through the week"><span class="rider" aria-hidden="true"><svg class="ghost" viewBox="0 -14 64 78" aria-hidden="true"><use class="skin" href="img/brand.svg#ghost" x="4" y="2" width="56" height="62"/><path class="spark" d="M33.8 37.16L29.9 41.66L31.7 41.66L30.5 44.96L34.4 40.16L32.42 40.16Z"/><g class="lights"><rect x="7.39" y="17.14" width="4.14" height="10.58" rx="2.07"/><rect x="52.47" y="17.14" width="4.14" height="10.58" rx="2.07"/></g><g class="face"><rect class="screen" x="14.52" y="12.54" width="34.96" height="19.32" rx="8.74"/><g class="eyes"><rect x="23.38" y="17.6" width="3.91" height="9.2" rx="1.96"/><rect x="36.72" y="17.6" width="3.91" height="9.2" rx="1.96"/></g><path class="glad" d="M21.19 24.27L24.64 19.9L28.09 24.27M35.91 24.27L39.36 19.9L42.81 24.27"/><ellipse class="mouth" cx="32" cy="22.2" rx="5.4" ry="6.4"/></g><use class="hat" x="17" y="-11" width="30" height="20"/></svg></span></div>
+    <p class="found" data-found role="status">Drag Ghost through the week.</p>
+  </div>
+  <p class="note">An example. Stormrix lines up your own crashes with what was installed that week: apps, updates and drivers.</p>
+  <figure class="inapp"><img src="img/app-week.png" width="1280" height="800" loading="lazy" alt="The What changed page in Stormrix: two weeks of days, crashes as dots above a line, installed things below it, and the words Graphics driver restarts began on Thursday 24 December."><figcaption>The same thing in the app. These crashes are made up.</figcaption></figure>
+</section>
+
+<section class="do" id="do" aria-labelledby="do-title">
+  <h2 id="do-title" data-tube="Say it. It’s done.">Say it. It’s done.</h2>
+  <div class="desk-row">
+    <div class="asks" role="group" aria-label="Pick something to say">
+      <button type="button" data-job="song">“Play my liked songs.”</button>
+      <button type="button" data-job="late">“Tell Sam I’m running late.”</button>
+      <button type="button" data-job="big">“I can’t read this, make it bigger.”</button>
+      <p>Overdrive presses the buttons in your apps for you. Sending, deleting and paying always wait for your yes.</p>
+    </div>
+    <div class="desk" data-desk aria-label="A drawn desktop that acts out what you pick" role="img">
+      <div class="isle"><i></i><span data-isle>Pick a sentence</span></div>
+      <div class="win music"><div class="side"><b>Home</b><b data-t="liked">Liked songs</b><b>Radio</b></div><div class="songs"><span></span><span></span><span></span></div><div class="play" data-t="play"></div><div class="eq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      <div class="win chat"><div class="who-to">Sam</div><p class="them">Where are you?</p><p class="me" data-me></p><div class="box" data-t="box"><span data-type></span><b data-t="send"></b></div></div>
+      <div class="win page"><h3>Recipe</h3><p>Two eggs, flour, milk and a pinch of salt. Mix, rest ten minutes, then fry in butter.</p><div class="slide"><i data-t="knob"></i></div></div>
+      <svg class="hand" viewBox="0 0 24 24"><path d="M4 2 L20 13 L13 14.5 L9.5 21 Z"/></svg>
+    </div>
+    <div class="ask-first" data-first hidden><p>Send “Running late, sorry!” to Sam?</p><button class="btn" type="button" data-yes>Yes, send it</button> <button class="btn line" type="button" data-no>No</button></div>
+  </div>
+</section>
+
+<section class="can" id="can" aria-labelledby="can-title">
+  <h2 id="can-title" data-tube="Can it do that?">Can it do that?</h2>
+  <form class="asker" data-can role="search">
+    <label for="can-q">Can it…</label><input id="can-q" type="text" autocomplete="off" maxlength="80" placeholder="fix my Wi-Fi?" aria-describedby="can-hint"><button class="btn" type="button" data-dice>Surprise me</button>
+  </form>
+  <p id="can-hint" class="sr-only">Answers appear below while you type.</p>
+  <div class="verdicts" data-answers aria-live="polite"></div>
+  <p class="note">The honest list for the beta. Your question stays in this page: nothing you type here is sent.</p>
+</section>
+
+<section class="plug" id="plug" aria-labelledby="plug-title">
+  <h2 id="plug-title" data-tube="Pull the plug.">Pull the plug.</h2>
+  <div class="wall">
+    <div class="socket" aria-hidden="true"><i></i><i></i></div>
+    <svg class="cable" aria-hidden="true"><path/></svg>
+    <button class="plugtop" type="button" aria-pressed="false" data-plug aria-label="Unplug the internet"><i></i><i></i><span>internet</span></button>
+  </div>
+  <div class="plug-foot">
+    <p class="big" data-plugsay role="status">This is your internet cable. Pull it out.</p>
+    <div class="talk" data-talk hidden><p class="q">Why is my laptop so loud?</p><p class="a" data-a></p></div>
+    <p>The AI runs on your own PC, so chat, checks and voice work offline once they’re set up. Your chats, diary and tasks are locked with a key made on your PC. We never get them.</p>
+    <p>Stormrix only goes online for things you ask for, like checking your mail. <a href="legal/privacy.html">All of them are listed here.</a></p>
+  </div>
+</section>
+
+<section class="real" aria-labelledby="real-title">
+  <h2 id="real-title" data-tube="The real thing.">The real thing.</h2>
+  <figure><img src="img/app-home-dark.png" width="1280" height="800" loading="lazy" alt="Stormrix’s Home screen: a box to ask anything, quick checks, live processor and memory use, and Ghost."><figcaption>A screenshot of Stormrix on Windows 11.</figcaption></figure>
+</section>
+
+<section class="price" id="price" aria-labelledby="price-title">
+  <h2 id="price-title" data-tube="Free now.">Free now.</h2>
+  <p class="big">Everything is unlocked during the beta. Fixing your PC stays free after it, too. These are the planned prices per month:</p>
+  <ul class="tickets">
+    <li><h3 data-tube="$0">$0</h3><b>Free</b><span>Troubleshooting, chat, voice, small pictures</span></li>
+    <li><h3 data-tube="$1">$1</h3><b>Images</b><span>Higher quality pictures</span></li>
+    <li><h3 data-tube="$2">$2</h3><b>Plus</b><span>A bigger AI, and Overdrive</span></li>
+    <li><h3 data-tube="$5">$5</h3><b>Pro</b><span>The biggest AI your PC can run, and Stormrix Code. Up to 200 uses in 5 hours, then the next one down answers.</span></li>
+  </ul>
+  <p class="note">US dollars. Prices may change, and tax may be added. Nothing is charged today. <a href="legal/refunds.html">Refund policy</a></p>
+</section>
+
+<section class="faq" id="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title" data-tube="Fair questions.">Fair questions.</h2>
+  <div>
+  <details><summary>What do I need?</summary><p>Windows 11 and 8 GB of memory for the small AI, 16 GB or more for the bigger ones. About 300 MB of space for Stormrix and 2.7 GB for the small AI. Windows 10 is untested.</p></details>
+  <details><summary>Can the AI delete my files or run commands?</summary><p>Not by itself. It picks from a fixed list of actions and can’t write its own commands. Deleting always waits for your yes.</p></details>
+  <details><summary>Who can read my chats?</summary><p>They’re encrypted on your PC and never sent to us. Without a password, anyone who can use your Windows account can open them. If you set one, keep the recovery code too, because we can’t reset it.</p></details>
+  <details><summary>Why does Windows warn me when I install it?</summary><p>The beta isn’t code-signed yet, so Windows doesn’t recognise it. PCs with Smart App Control switched on don’t open it at all. Leave that protection on and wait for the signed version. The download page shows a checksum you can compare.</p></details>
+  <details><summary>Which AI models does it use?</summary><p>Open Qwen models with Stormrix’s own instructions on top.</p></details>
+  </div>
+</section>
+
+<section class="end" id="end" aria-labelledby="end-title">
+  <h2 id="end-title" data-tube="Take Ghost home.">Take Ghost home.</h2>
+  <div class="dress">
+    <div class="model" data-model><svg class="ghost" viewBox="0 -14 64 78" aria-hidden="true"><use class="skin" href="img/brand.svg#ghost" x="4" y="2" width="56" height="62"/><path class="spark" d="M33.8 37.16L29.9 41.66L31.7 41.66L30.5 44.96L34.4 40.16L32.42 40.16Z"/><g class="lights"><rect x="7.39" y="17.14" width="4.14" height="10.58" rx="2.07"/><rect x="52.47" y="17.14" width="4.14" height="10.58" rx="2.07"/></g><g class="face"><rect class="screen" x="14.52" y="12.54" width="34.96" height="19.32" rx="8.74"/><g class="eyes"><rect x="23.38" y="17.6" width="3.91" height="9.2" rx="1.96"/><rect x="36.72" y="17.6" width="3.91" height="9.2" rx="1.96"/></g><path class="glad" d="M21.19 24.27L24.64 19.9L28.09 24.27M35.91 24.27L39.36 19.9L42.81 24.27"/><ellipse class="mouth" cx="32" cy="22.2" rx="5.4" ry="6.4"/></g><use class="hat" x="17" y="-11" width="30" height="20"/></svg></div>
+    <div class="wardrobe">
+      <div role="group" aria-label="Hat"><button type="button" data-hat="" aria-pressed="true">No hat</button><button type="button" data-hat="cap" aria-pressed="false">Cap</button><button type="button" data-hat="crown" aria-pressed="false">Crown</button><button type="button" data-hat="party" aria-pressed="false">Party</button><button type="button" data-hat="phones" aria-pressed="false">Headphones</button></div>
+      <div role="group" aria-label="Colour" class="skins"><button type="button" data-skin="white" aria-pressed="true" aria-label="White"></button><button type="button" data-skin="yellow" aria-pressed="false" aria-label="Yellow"></button><button type="button" data-skin="pink" aria-pressed="false" aria-label="Pink"></button><button type="button" data-skin="orange" aria-pressed="false" aria-label="Orange"></button><button type="button" data-skin="ink" aria-pressed="false" aria-label="Black"></button></div>
+      <a class="btn huge" href="beta.html#download">Download for Windows</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-brand"><svg class="mark" aria-hidden="true"><use href="img/brand.svg#mark"/></svg> Stormrix</div>
+  <nav aria-label="Footer">
+    <a href="support.html">Support</a>
+    <a href="legal/contact.html">Contact</a>
+    <a href="legal/privacy.html">Privacy</a>
+    <a href="legal/cookies.html">Cookies</a>
+    <a href="legal/terms.html">Terms</a>
+    <a href="legal/refunds.html">Refunds</a>
+    <a href="legal/accessibility.html">Accessibility</a>
+  </nav>
+  <p class="fine">Stormrix isn't affiliated with Microsoft. Windows is a trademark of the Microsoft group of companies.</p>
+</footer>
+</body>
+</html>

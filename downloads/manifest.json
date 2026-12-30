@@ -1,0 +1,12 @@
+{
+  "builds": [
+    {
+      "version": "0.9.5 beta",
+      "file": "Stormrix-0.9.5-beta-setup.exe",
+      "sha256": "69f0b4e2b25ad5c5c4a2d21705b3665b5bb79bd62de7a117c033670506e8c64a",
+      "size_mb": 69.4,
+      "verified": true,
+      "notes": "One installer with the AI engine and the picture engine inside. No administrator rights. The small AI is a separate 2.7 GB download."
+    }
+  ]
+}
